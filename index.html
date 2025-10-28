@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phonebook App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📞 Phonebook Application</h1>
+
+    <div class="form-section">
+      <h2>Add (OR) Update Contact</h2>
+      <input type="text" id="name" placeholder="Enter Name">
+      <input type="text" id="phone" placeholder="Enter Phone Number">
+      <button id="addBtn">Save Contact</button>
+      <button id="updateBtn" style="display:none;">Update Contact</button>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="search" placeholder="Search by name or phone">
+    </div>
+
+    <h2>All Contacts</h2>
+    <div id="contactList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
